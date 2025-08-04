@@ -7,8 +7,11 @@ node_modules/
 # Google Cloud credentials
 *.json
 
-# Output files
+# Inpu / Output files
+data/*
+podcast/*
 *.mp3
+
 
 # Logs
 npm-debug.log*
@@ -17,3 +20,4 @@ yarn-error.log*
 
 # VS Code settings
 .vscode/
+.DS_Store
